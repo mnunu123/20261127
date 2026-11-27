@@ -1,0 +1,88 @@
+META = {
+    "title": "소셜미디어와 창업전략 기말 대비 교재",
+    "course": "소셜미디어와 창업전략",
+    "school": "경북대학교",
+    "term": "2026학년도 2학기",
+    "prof": "김보라 교수",
+}
+
+# 받은 족보 세 묶음을 순서대로 A, B, C로 부른다.
+# (번호, 문제, 형식, 교재 장, 별 개수)
+_JOKBO = [
+    ("A-1", "SNS의 정의", "약술", "ch1", 0),
+    ("A-2", "소셜 미디어의 특징을 설명하시오", "약술", "ch1", 0),
+    ("A-3", "소셜미디어와 대중매체 특성 차이를 설명하시오", "약술", "ch1", 0),
+    ("A-4", "크라우드펀딩 설명(수익에 대한 분배금)을 보고 종류 맞추기 (정답: 증권형)", "객관식·단답", "ch2", 0),
+    ("A-5", "해외 크라우드 펀딩이 아닌 것은?", "객관식", "ch2", 1),
+    ("A-6", "소셜미디어가 아닌 것은?", "객관식", "ch1", 0),
+    ("A-7", "라이브 커머스에 대해 설명하시오", "약술", "ch3", 1),
+    ("A-8", "스마트 스토어를 개설할 때 필요 없는 서류는?", "객관식", "ch6", 0),
+    ("A-9", "메타버스에 대해 설명하시오", "약술", "ch4", 2),
+    ("A-10", "국내 크라우드 펀딩 회사 3개를 적으시오", "단답", "ch2", 1),
+    ("A-11", "ifland, 제페토, 게더타운에 대해 설명하시오", "약술", "ch4", 0),
+    ("A-12", "크라우드 펀딩 의의 4가지를 적으시오", "약술", "ch2", 0),
+    ("B-1", "쇼핑검색 랭킹 밑에 쓰인 것 전부", "빈칸", "ch5", 0),
+    ("B-2", "SNS 강점과 약점", "약술", "ch1", 1),
+    ("B-3", "소셜미디어 강점", "약술", "ch1", 0),
+    ("B-4", "초기창업자", "단답·약술", "ch8", 0),
+    ("B-5", "페르소나", "객관식", "ch8", 0),
+    ("B-6", "다음 중 보호받지 못하는 저작물은?", "객관식", "ch7", 0),
+    ("B-7", "공중송신권", "객관식", "ch7", 0),
+    ("B-8", "2차적 저작물 설명", "약술", "ch7", 1),
+    ("B-9", "크라우드펀딩 업체 현황에 있는 기업 이름 쓰기", "단답", "ch2", 1),
+    ("B-10", "사업자 등록 시 필요한 서류", "객관식", "ch6", 0),
+    ("B-11", "롱테일 키워드", "객관식", "ch5", 0),
+    ("B-12", "라이브커머스 플랫폼이 아닌 것은?", "객관식", "ch3", 0),
+    ("C-1", "적합도·인기도·신뢰도 아래 내용과 동그라미 채우기", "빈칸", "ch5", 0),
+    ("C-2", "라이브커머스에 필요하지 않은 서류", "객관식", "ch6", 0),
+    ("C-3", "크라우드 펀딩 의의", "약술", "ch2", 0),
+    ("C-4", "크라우드펀딩 종류별 업체", "단답", "ch2", 1),
+    ("C-5", "해외 크라우드 펀딩 종류별 업체", "단답", "ch2", 1),
+    ("C-6", "국내 크라우드펀딩 업체가 아닌 것은?", "객관식", "ch2", 0),
+    ("C-7", "메타버스 플랫폼", "객관식·단답", "ch4", 0),
+]
+
+JOKBO = [
+    {"id": i, "set": i.split("-")[0], "text": t, "kind": k, "ch": ch, "stars": s}
+    for (i, t, k, ch, s) in _JOKBO
+]
+
+# 강의자료에 없는 족보 주제를 채울 때 확인한 자료
+SOURCES = [
+    {"title": "국세청 — 사업자등록 신청 시 제출서류",
+     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7778"},
+    {"title": "찾기쉬운 생활법령정보 — 저작권법 제7조 보호받지 못하는 저작물",
+     "url": "https://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=695"},
+    {"title": "문화체육관광부 — 저작물의 종류(2차적저작물)",
+     "url": "https://www.mcst.go.kr/kor/s_policy/copyright/knowledge/know03.jsp"},
+    {"title": "저작권법 제2조 정의(공중송신·방송)",
+     "url": "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD,_%EC%A0%9C10807%ED%98%B8)"},
+    {"title": "네이버쇼핑 상품검색 SEO 가이드 정리(적합도·인기도·신뢰도)",
+     "url": "https://inside.ampm.co.kr/insight/853"},
+    {"title": "네이버 스마트스토어 가입 유형별 구비 서류",
+     "url": "https://www.klog.kr/info/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8A%A4%ED%86%A0%EC%96%B4-%ED%8C%90%EB%A7%A4%EC%9E%90%EC%84%BC%ED%84%B0"},
+    {"title": "토스페이먼츠 — 네이버 쇼핑라이브 이용 조건",
+     "url": "https://www.tosspayments.com/blog/articles/semo-97"},
+    {"title": "SBS Biz(2026.9.29) — 홈쇼핑과 라이브커머스 규제 차이",
+     "url": "https://biz.sbs.co.kr/amp/article/20000337289"},
+    {"title": "네플라 위키 — 크라우드펀딩 유형과 적용 법률",
+     "url": "https://www.nepla.ai/wiki/%EA%B8%88%EC%9C%B5-%ED%88%AC%EC%9E%90-%EC%99%B8%EA%B5%AD%ED%99%98/%ED%95%80%ED%85%8C%ED%81%AC-%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0/%ED%81%AC%EB%9D%BC%EC%9A%B0%EB%93%9C-%ED%8E%80%EB%94%A9-crowd-funding/%ED%81%AC%EB%9D%BC%EC%9A%B0%EB%93%9C%ED%8E%80%EB%94%A9-%EC%9C%A0%ED%98%95-2w0ndrzvr9j7"},
+    {"title": "세계일보(2018) — 자금조달을 넘어선 크라우드펀딩의 역할",
+     "url": "https://www.segye.com/view/20180511003462"},
+    {"title": "중소기업창업 지원법 제2조(창업기업·초기창업기업·예비창업자)",
+     "url": "https://www.nepla.ai/law/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%B0%BD%EC%97%85%EC%A7%80%EC%9B%90%EB%B2%95"},
+    {"title": "telecoms.com — SK텔레콤 이프랜드 서비스 종료",
+     "url": "https://telecoms.com/metaverse/sk-telecom-pulls-the-plug-on-ifland"},
+    {"title": "네이버 보도자료 — 제페토, 독립 법인 네이버제트로 출발",
+     "url": "https://navercorp.com/media/pressReleasesDetail?seq=30106"},
+    {"title": "삼성SDS — ASF 메타버스 4유형과 예시",
+     "url": "https://www.samsungsds.com/kr/insights/social_platform_metaverse.html"},
+    {"title": "이코노미스트 — 2D 메타버스 ZEP",
+     "url": "https://economist.co.kr/article/view/ecn202306190019"},
+    {"title": "중앙대 논문 — SNS의 특성(참여·공개·대화·커뮤니티·연결)",
+     "url": "https://scholarworks.bwise.kr/cau/bitstream/2019.sw.cau/39096/1/SNS%20%ec%83%81%20%ec%82%ac%ec%9a%a9%ec%9e%90%20%ea%b0%84%20%e2%80%98%ea%b4%80%ea%b3%84%e2%80%99%ec%9d%98%20%ec%9d%98%eb%af%b8%ec%97%90%20%eb%8c%80%ed%95%9c%20%ed%95%b4%ec%84%9d%ec%a0%81%20%ec%a0%91%ea%b7%bc.pdf"},
+    {"title": "데일리안(2025.2) — 증권형 크라우드펀딩 중개 현황",
+     "url": "https://www.dailian.co.kr/news/view/1461160/"},
+    {"title": "인블로그 용어집 — 롱테일 키워드",
+     "url": "https://inblog.ai/ko/glossary/long-tail-keyword"},
+]
